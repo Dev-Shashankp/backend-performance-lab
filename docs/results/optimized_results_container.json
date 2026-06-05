@@ -1,0 +1,14 @@
+{
+  "requests": 30,
+  "concurrency": 3,
+  "total_seconds": 0.238,
+  "throughput_rps": 125.93,
+  "avg_ms": 10.16,
+  "p50_ms": 8.02,
+  "p95_ms": 24.83,
+  "max_ms": 26.34,
+  "avg_server_duration_ms": 1.95,
+  "successful_requests": 30,
+  "errors": 0,
+  "error_types": []
+}
